@@ -54,7 +54,7 @@ However it can be much faster than that. ModCheck 1.6 introduces ModCheck.FindFi
     </PatchOperation>
 <Patch>
 ```
-Now it's ModCheck.FindFile, which is in charge of rejecting the wrong xml files, not some xpath search. Since it's highly optimized and works on metadata rather than the xml file contents, it's much faster. One profiling result indicates around 800 times faster than xpath searches when it comes to rejecting wrong files and that's an average and using an optimized xpath search.
+Now it's ModCheck.FindFile, which is in charge of rejecting the wrong xml files. Usage is simple. Just write modName and file for the xml data you plan to patch. This simplification of comparisons combined with highly optimized code will make this approach much faster. One profiling result indicates around 800 times faster than xpath searches when it comes to rejecting wrong files and that's an average and using an optimized xpath search.
 
 ### FindFile vs isModLoaded
 
