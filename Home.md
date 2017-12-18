@@ -11,3 +11,5 @@ Guides:
 
 Individual patch operations:
 to be added
+
+* [isModLoaded](isModLoaded)
