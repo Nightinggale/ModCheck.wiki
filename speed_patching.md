@@ -3,12 +3,12 @@ This is a guide on how to write fast running patch files. Using this guide will 
 A patch xml file with two additions for the same xml file will look like this:
 ```xml
 <Patch>
-    <PatchOperation Class="PatchOperationAdd">
+    <Operation Class="PatchOperationAdd">
         <!-- some patching code -->
-    </PatchOperation>
-    <PatchOperation Class="PatchOperationAdd">
+    </Operation>
+    <Operation Class="PatchOperationAdd">
         <!-- some other patching code -->
-    </PatchOperation>
+    </Operation>
 <Patch>
 ```
 
@@ -18,7 +18,7 @@ What is needed is a way to skip searching when the patch writer know it will fai
 
 ```xml
 <Patch>
-    <PatchOperation Class="PatchOperationSequence">
+    <Operation Class="PatchOperationSequence">
         <success>Always</success>
         <operations>
             <li Class="PatchOperationAdd">
@@ -28,7 +28,7 @@ What is needed is a way to skip searching when the patch writer know it will fai
                 <!-- some other patching code -->
             </li>
         </operations>
-    </PatchOperation>
+    </Operation>
 <Patch>
 ```
 
@@ -37,7 +37,7 @@ It's mostly the same code. However the difference is that a sequence listens to 
 However it can be much faster than that. ModCheck 1.6 introduces ModCheck.FindFile. Using it will look like this:
 ```xml
 <Patch>
-    <PatchOperation Class="PatchOperationSequence">
+    <Operation Class="PatchOperationSequence">
         <success>Always</success>
         <operations>
             <li Class="ModCheck.FindFile">
@@ -51,7 +51,7 @@ However it can be much faster than that. ModCheck 1.6 introduces ModCheck.FindFi
                 <!-- some other patching code -->
             </li>
         </operations>
-    </PatchOperation>
+    </Operation>
 <Patch>
 ```
 Now it's ModCheck.FindFile, which is in charge of rejecting the wrong xml files. Usage is simple. Just write modName and file for the xml data you plan to patch. This simplification of comparisons combined with highly optimized code will make this approach much faster. One profiling result indicates around 800 times faster than xpath searches when it comes to rejecting wrong files and that's an average and using an optimized xpath search.
