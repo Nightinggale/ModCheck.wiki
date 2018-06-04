@@ -9,11 +9,11 @@ The main reason for using this is game startup time. By far the slowest part of 
 
 ***
 # Tags
-| Tag        | Mandatory | Type   | Description                                      | 
-|------------|:---------:|:------:|--------------------------------------------------|
-| patchName  | no        | string | Name of patch for log/profiling                  |
-| modName    | no        | string | Name of the mod you want to patch                |
-| file       | no        | string | Name of the file you want to patch, without path |
+| Tag           | Mandatory | Type   | Description                                      | 
+|---------------|:---------:|:------:|--------------------------------------------------|
+| [[patchName]] | no        | string | Name of patch for log/profiling                  |
+| modName       | no        | string | Name of the mod you want to patch                |
+| file          | no        | string | Name of the file you want to patch, without path |
 
 ***
 # Pass condition
