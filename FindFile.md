@@ -19,7 +19,7 @@ If modName or file is skipped, it will be assumed to be true. Skipping both will
 
 ***
 # Example
-```
+```xml
 <li Class="ModCheck.FindFile">
     <patchName>Modifying room stats</patchName>
     <modName>Core</modName>
