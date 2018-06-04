@@ -15,7 +15,11 @@ The main reason for using this is game startup time. By far the slowest part of 
 | modName    | no        | string | Name of the mod you want to patch                |
 | file       | no        | string | Name of the file you want to patch, without path |
 
-If modName or file is skipped, it will be assumed to be true. Skipping both will make the check be true every single time, making the operation pointless.
+***
+# Pass condition
+
+file needs to match the name of the current file and modName needs to match the name of the owner of that file.
+If test or modName is not included, that part is skipped, allowing patching all files of a certain name or all files in a certain mod. This can be useful in more complex patch file setup. Skipping both is allowed, but pointless as it pass all files.
 
 ***
 # Example
