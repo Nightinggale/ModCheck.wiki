@@ -1,5 +1,5 @@
 # What it does
-FindFile is an operation, which can be used to tell which file to patch.
+Tests if the version in about.xml in a specific mod is of at least a specific version.
 
 ***
 
