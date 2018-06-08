@@ -8,9 +8,10 @@ Makes it easier to read the patch file as it helps tell testing and actions apar
 
 ***
 # Tags
-| Tag             | Mandatory | Type   | Default | Description                    | 
-|-----------------|:---------:|:------:|:-------:|--------------------------------|
-| tests           | yes       | list   |         | The list of operations to test |
+| Tag             | Mandatory | Type   | Default | Description                     | 
+|-----------------|:---------:|:------:|:-------:|---------------------------------|
+| [[patchName]]   | no        | string |         | Name of patch for log/profiling |
+| tests           | yes       | list   |         | The list of operations to test  |
 
 ***
 # Pass condition
