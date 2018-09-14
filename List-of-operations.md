@@ -1,6 +1,6 @@
 Testing based operations:
 
-* [[FindFile]]
+* [[FindFile]] (Removed in B19 due to vanilla changes)
 * [[IsModLoaded]]
 * [[LoadOrder]]
 * [[IsVersion]]
@@ -18,3 +18,7 @@ Flow control operations:
 * [[Once]]
 * [[Sequence]]
 * [[Loop]]
+* [[Search]]
+
+XML data modifying operations:
+* [[Move]]
