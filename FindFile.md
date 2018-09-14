@@ -1,6 +1,8 @@
 # REMOVED IN B19
 
-Vanilla made a complete rewrite of the patching code between B18 and B19. As a result, the entire idea behind FindFile will no longer work and it's unfixable.
+FindFile was designed to compensate for a performance killing design flaw in vanilla B18 and A17. Vanilla B19 had a rewrite to get rid of the design flaw. This not only renders FindFile impossible to implement, it also removes the slow performance, which FindFile should compensate for. In fact FindFile only compensated for the patching slowdown while B19's redesign improves both patching and the overhead unreachable by FindFile, meaning B19 is even faster than B18 with perfectly set up FindFile.
+
+In short: FindFile is dead and the vanilla replacement is better.
 
 ***
 
