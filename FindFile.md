@@ -1,3 +1,10 @@
+# REMOVED IN B19
+
+Vanilla made a complete rewrite of the patching code between B18 and B19. As a result, the entire idea behind FindFile will no longer work and it's unfixable.
+
+***
+
+
 # What it does
 FindFile is an operation, which can be used to tell which file to patch.
 
