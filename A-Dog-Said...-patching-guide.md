@@ -22,12 +22,13 @@ Usage: replace AnimalA, AnimalB etc with your animals.
 Delete any recipes, which doesn't apply to your animal.
 
 If some parts doesn't apply to all your animals, you should copy paste PatchOperationAdd.
-Say only half the animals have tails. Make a copy PatchOperationAdd, delete all references to tails
-and then delete all references to non-tail objects in the copy.
+Say only half the animals have tails. Make a copy PatchOperationAdd, delete all references
+to tails and then delete all references to non-tail objects in the copy.
 
 Be aware that the first item doesn't start with or while the rest does.
-Also be aware that each PatchOperationAdd takes around the same time regardless of how many recipes it triggers on.
-This mean you should split into multiple if you need it for game values, but not if it's just because "it looks nicer".
+Also be aware that each PatchOperationAdd takes around the same time regardless of how many
+recipes it triggers on. This mean you should split into multiple if you need it for game
+values, but not if it's just because "it looks nicer".
 
 -->
 
