@@ -2,7 +2,7 @@ Whenever a mod adds animals, it seems to be expected that it adds a patch for [A
 
 This is not an ideal solution. The user will have to pay attention to not only the mod itself, but also a patch for it and only add it if a third patch is loaded. Also even though all the templates provides the same result ingame, not all of them are equally fast. In fact some are dead slow compared to some other templates.
 
-This page provides a template, which makes use of [[ModCheck]] to make an [[included patchmod]] and make it as fast as possible.
+This page provides a template, which makes use of [[ModCheck]] to make an [[included patchmod]], which eliminates the need for a standalone patchmod. On top of that the template aims to be as fast as possible.
 
 Usage guide is in the start of the file as comments.
 
