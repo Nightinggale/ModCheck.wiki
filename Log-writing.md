@@ -27,13 +27,13 @@ The Verbose prefix indicates the text will only be written to the log if verbose
 ModCheck applies some arguments to the string, meaning you get some "keywords", which will be replaced while printing.
 
 
-| What you write | What enters the log                           | Note                 |
-|:--------------:|-----------------------------------------------|----------------------|
-| {0}            | Name of mod being patched                     | [[FindFile]] modName |
-| {1}            | Name of file being patched                    | [[FindFile]] file    |
-| {2}            | Name of mod the patch file is from            |                      |
-| {3}            | [[patchName]] from root of this patch         |                      |
-| {4}            | [[patchName]] from the operation writing this |                      |
+| What you write | What enters the log                           | Version  | Note                 |
+|:--------------:|-----------------------------------------------|----------|----------------------|
+| {0}            | Name of mod being patched                     | B18 only | [[FindFile]] modName |
+| {1}            | Name of file being patched                    | B18 only | [[FindFile]] file    |
+| {2}            | Name of mod the patch file is from            |          |                      |
+| {3}            | [[patchName]] from root of this patch         |          |                      |
+| {4}            | [[patchName]] from the operation writing this |          |                      |
 
 
 Note: the last 3 will often be obvious while writing the patch. They are added because the error message system relies on the same system and that one benefits from being able to tell where the patch is located.
